@@ -66,7 +66,7 @@ docker compose up -d --build
 |---|---|---|---|
 | `app/` `db/` ที่ราก repo | T02–T03 | v1 Monolith | `t02` · `t03` |
 | `v2-layered/` | T04 | v2 Layered + Modular Monolith · เริ่มจากโค้ด v1 แล้วทีมตัดเป็นสามชั้น | `t04-start` (ผลของผู้สอนอยู่ที่ `t04`) |
-| `v3-ntier/` | T05–T07 | Client–Server / N-Tier (web + api + db) | `t05` · `t07` |
+| `v3-ntier/` | T05–T07 | N-Tier (web + api + db) | `t05` · `t07` |
 | `v4-cloud/` | T08 · T12–T14 | N-Tier บน Cloud · **ระบบส่งมอบของทีม** | `t08` |
 | `v4-data/` | T09 | ทางเลือกข้อมูล PostgreSQL / MongoDB | `t09` |
 | `v5-split/` | T10 | แยกบริการ | `t10` |
