@@ -6,7 +6,8 @@
 | path | งาน | เริ่ม |
 |---|---|---|
 | `team-charter.md` | D02 | ก่อน T02 |
-| `labs/t02.md` … `labs/t14.md` | L02–L14 บันทึกแล็บ ส่งก่อนคาบถัดไป | T02 |
+| `labs/t02.md` … `labs/t14.md` | L02–L14 บันทึกแล็บ ส่งก่อนคาบถัดไป · ใช้ปุ่มคัดลอกบันทึกแล็บในใบงาน | T02 |
+| `labs/t04-steps.md` · `labs/t05-steps.md` | L04b · L05b งานรอบสอง เฉพาะ SEC2 | T04 |
 | `arch-01-context.md` | ARCH-01 · D03 · A5a | T03 |
 | `arch-02-diagrams/` | ARCH-02 · D04 · D06 · A5a · A5b | T05 |
 | `arch-03-adr/ADR-001-<ชื่อเรื่อง>.md` | ARCH-03 · D05 · A5a · A5b | T06 |
